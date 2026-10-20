@@ -1,5 +1,5 @@
-AWS NEtworking - 
----------------
+AWS Networking - VPC
+---------------------
 
 VPC = Large Network
 Subnet = Smaller Network inside a VPC , One VPC can contain multiple subnets
